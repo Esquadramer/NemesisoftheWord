@@ -39,14 +39,16 @@ Sou um Desenvolvedor Backend apaixonado por Criação de Programas e Jogos. Ador
 
 # 📌 Projeto
 
-![Screenshot do Meu Projeto](/public/print.png)
-
 ### 🏆 Quanto tempo você sobrevive?
 Um projeto requisitado pela Uninter como conclusão do módulo de (Linguagem de Programação Aplicada) um jogo feito em Python 2D
 
-### Como Baixar e Contribuir?:
+### Como Baixar e jogar o Nemesis of the World?:
 
-Por ser Online não precisa baixar, somente acessar
+1° Basta você baixar as as seguintes pastas "dist" e a "assets".
+
+2° Pegue o executável da pasta "dist" e coloque na mesma pasta que está a pasta "assets"
+
+3° Execute o jogo
 
 ### Tecnologias utilizadas:
 ### Linguagens de Programação
